@@ -164,4 +164,4 @@ That's pretty much everything you need to know to run it.
 
 Setup a `tcpdump` tracing to see the ongoing traffic. Have fun!
 
-[![Trace](trace.jpg)](https://github.com/heimiricmr/bromelia-eir/blob/master/docs/trace.jpg)
+[![Trace](https://github.com/heimiricmr/bromelia-eir/blob/master/docs/trace.jpg)](https://github.com/heimiricmr/bromelia-eir/blob/master/docs/trace.jpg)
